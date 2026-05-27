@@ -1,0 +1,172 @@
+body {
+  font-family: 'Caveat', cursive;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f1e8;
+}
+
+/* RESET GLOBAL DE BOTONES (CLAVE) */
+button {
+  font-family: inherit;
+  outline: none !important;
+  box-shadow: none !important;
+  border: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* QUITA EL CONTORNO DEL FOCUS EN TODOS LOS CASOS */
+button:focus,
+button:focus-visible,
+button:active {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* evita el borde raro al click en Chrome */
+button::-moz-focus-inner {
+  border: 0;
+}
+
+/* CONTENEDOR */
+.book {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f4f1e8 0%, #e8dcc0 100%);
+}
+
+.page {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  max-width: 600px;
+  width: 100%;
+  font-size: 24px;
+  line-height: 1.5;
+}
+
+/* PREGUNTA */
+.question-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  justify-content: center;
+  gap: 10px;
+}
+
+.question-section h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+/* BOCONCITO */
+.sound-btn {
+  background: #ddd;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sound-btn:hover {
+  background: #ccc;
+}
+
+/* IMAGEN */
+.image-section {
+  width: 100%;
+  height: 250px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ALTERNATIVAS */
+.alternatives-section {
+  margin-bottom: 40px;
+}
+
+.alternative {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.alternative span {
+  flex: 1;
+  margin-right: 10px;
+}
+
+/* NAV */
+.navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navigation button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background: #8b4513;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  font-family: 'Caveat', cursive;
+}
+
+.navigation button:hover:not(:disabled) {
+  background: #654321;
+}
+
+.navigation button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.navigation span {
+  font-size: 20px;
+}
+*:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+/* 🔥 FIX MOBILE AZUL */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: #333;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+/* 🔥 FORZAR TEXTO NEGRO EN MOBILE */
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: #000 !important;
+}
+
+a {
+  color: #000 !important;
+  text-decoration: none;
+}
